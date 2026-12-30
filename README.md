@@ -143,6 +143,7 @@ Expiry dates are judged as of 2026-12-23.
 - **The first pictures after a pause can be old ones.** A camera sleeps until it is read. `kit/client.py` reads it for a second and keeps the last picture.
 - **Leave texture streaming off** (it is off in `machine.json`). With it on we once saw labels drawn black.
 - **Changing objects or the world's settings needs a stop and start.** `sim-world` answers `{"command": "reset"}`, which puts everything back to its start.
+- A picture can come out smeared: it happened once in the trials, and the cause is not known. Read the camera again before you rely on small print.
 
 ## Measured in the sandbox
 
