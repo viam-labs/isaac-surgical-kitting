@@ -1,0 +1,2297 @@
+{
+ "modules": [
+  {
+   "type": "registry",
+   "name": "isaac-sim",
+   "module_id": "viam-labs:isaac-sim",
+   "version": "0.0.8",
+   "first_run_timeout": "2h0m0s"
+  }
+ ],
+ "packages": [
+  {
+   "name": "surgical-kitting-assets",
+   "package": "5abeed3c-7781-4841-997c-21dacf8f9837/surgical-kitting-assets",
+   "type": "archive",
+   "version": "1.0.0"
+  }
+ ],
+ "components": [
+  {
+   "name": "sim-world",
+   "api": "rdk:component:generic",
+   "model": "viam-labs:isaac-sim:world",
+   "attributes": {
+    "headless": true,
+    "livestream": false,
+    "usd_stage": "${packages.archive.surgical-kitting-assets}/scene/room.usda",
+    "dome_light": false,
+    "lighting": {
+     "lights": []
+    },
+    "kit_settings": {
+     "/rtx-transient/resourcemanager/enableTextureStreaming": false,
+     "/rtx/translucency/worldEps": 1e-05,
+     "/rtx/translucency/maxRefractionBounces": 8,
+     "/rtx/post/aa/op": 4,
+     "/rtx/directLighting/sampledLighting/autoEnable": false,
+     "/rtx/directLighting/sampledLighting/enabled": false
+    },
+    "real_time": true,
+    "physics_dt": 0.008333333333333333,
+    "rendering_dt": 0.06666666666666667,
+    "camera_idle_sec": 0.5,
+    "boot_timeout_sec": 600,
+    "world_state_store": "",
+    "props": [
+     {
+      "name": "scalpel_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_1.usda",
+      "mass": 0.025,
+      "position": [
+       2.75833,
+       0.75175,
+       1.0532
+      ],
+      "orientation_wxyz": [
+       -0.077279,
+       7.9e-05,
+       8e-06,
+       0.99701
+      ]
+     },
+     {
+      "name": "scalpel_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_2.usda",
+      "mass": 0.025,
+      "position": [
+       2.74797,
+       0.73121,
+       1.06068
+      ],
+      "orientation_wxyz": [
+       -0.058326,
+       -0.000178,
+       -6.5e-05,
+       0.998298
+      ]
+     },
+     {
+      "name": "scalpel_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_3.usda",
+      "mass": 0.025,
+      "position": [
+       2.752,
+       0.77678,
+       1.06819
+      ],
+      "orientation_wxyz": [
+       0.088351,
+       -0.000171,
+       -9.8e-05,
+       0.996089
+      ]
+     },
+     {
+      "name": "scalpel_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_4.usda",
+      "mass": 0.025,
+      "position": [
+       2.73463,
+       0.72608,
+       1.07565
+      ],
+      "orientation_wxyz": [
+       -0.030819,
+       -2.5e-05,
+       -0.00015,
+       0.999525
+      ]
+     },
+     {
+      "name": "scalpel_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_5.usda",
+      "mass": 0.025,
+      "position": [
+       2.73974,
+       0.71637,
+       1.08314
+      ],
+      "orientation_wxyz": [
+       0.024839,
+       -8e-06,
+       -0.000125,
+       0.999691
+      ]
+     },
+     {
+      "name": "scalpel_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_6.usda",
+      "mass": 0.025,
+      "position": [
+       2.74685,
+       0.72201,
+       1.09813
+      ],
+      "orientation_wxyz": [
+       8.9e-05,
+       -0.998088,
+       -0.061813,
+       -9.2e-05
+      ]
+     },
+     {
+      "name": "scalpel_7",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_7.usda",
+      "mass": 0.025,
+      "position": [
+       2.74254,
+       0.76415,
+       1.09814
+      ],
+      "orientation_wxyz": [
+       -0.048197,
+       -0.000106,
+       -0.000117,
+       0.998838
+      ]
+     },
+     {
+      "name": "scalpel_8",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_8.usda",
+      "mass": 0.025,
+      "position": [
+       2.73605,
+       0.71536,
+       1.10561
+      ],
+      "orientation_wxyz": [
+       0.038346,
+       1.5e-05,
+       -0.000147,
+       0.999265
+      ]
+     },
+     {
+      "name": "scalpel_9",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_9.usda",
+      "mass": 0.025,
+      "position": [
+       2.75328,
+       0.74089,
+       1.11312
+      ],
+      "orientation_wxyz": [
+       -0.016744,
+       -2e-06,
+       -0.000162,
+       0.99986
+      ]
+     },
+     {
+      "name": "scalpel_10",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_10.usda",
+      "mass": 0.025,
+      "position": [
+       2.73503,
+       0.73561,
+       1.1206
+      ],
+      "orientation_wxyz": [
+       0.999785,
+       0.000142,
+       6.6e-05,
+       0.020738
+      ]
+     },
+     {
+      "name": "scalpel_11",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_11.usda",
+      "mass": 0.025,
+      "position": [
+       2.77501,
+       0.75303,
+       1.1281
+      ],
+      "orientation_wxyz": [
+       0.007784,
+       0.000143,
+       -0.000142,
+       0.99997
+      ]
+     },
+     {
+      "name": "scalpel_12",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_12.usda",
+      "mass": 0.025,
+      "position": [
+       2.74021,
+       0.73717,
+       1.14189
+      ],
+      "orientation_wxyz": [
+       0.113786,
+       0.006751,
+       0.993482,
+       -0.000841
+      ]
+     },
+     {
+      "name": "scalpel_13",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/scalpel_13.usda",
+      "mass": 0.025,
+      "position": [
+       2.73728,
+       0.74734,
+       1.14118
+      ],
+      "orientation_wxyz": [
+       0.990738,
+       0.006865,
+       -0.113613,
+       -0.074046
+      ]
+     },
+     {
+      "name": "adson_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/adson_1.usda",
+      "mass": 0.022,
+      "position": [
+       2.74964,
+       -0.72921,
+       0.4732
+      ],
+      "orientation_wxyz": [
+       0.211873,
+       6e-06,
+       -1e-06,
+       0.977297
+      ]
+     },
+     {
+      "name": "adson_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/adson_2.usda",
+      "mass": 0.022,
+      "position": [
+       2.74632,
+       -0.72731,
+       0.48469
+      ],
+      "orientation_wxyz": [
+       0.173843,
+       0.000176,
+       -8e-06,
+       0.984773
+      ]
+     },
+     {
+      "name": "adson_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/adson_3.usda",
+      "mass": 0.022,
+      "position": [
+       2.75318,
+       -0.71213,
+       0.49619
+      ],
+      "orientation_wxyz": [
+       0.181498,
+       0.000185,
+       6e-06,
+       0.983391
+      ]
+     },
+     {
+      "name": "adson_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/adson_4.usda",
+      "mass": 0.022,
+      "position": [
+       2.76037,
+       -0.71428,
+       0.50768
+      ],
+      "orientation_wxyz": [
+       -0.999644,
+       -5.4e-05,
+       -0.000292,
+       -0.026674
+      ]
+     },
+     {
+      "name": "adson_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/adson_5.usda",
+      "mass": 0.022,
+      "position": [
+       2.77363,
+       -0.70671,
+       0.51917
+      ],
+      "orientation_wxyz": [
+       -0.999991,
+       -6.5e-05,
+       -0.0003,
+       -0.004257
+      ]
+     },
+     {
+      "name": "adson_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/adson_6.usda",
+      "mass": 0.022,
+      "position": [
+       2.71798,
+       -0.74042,
+       0.52984
+      ],
+      "orientation_wxyz": [
+       -0.006871,
+       -0.972208,
+       -0.03255,
+       -0.231744
+      ]
+     },
+     {
+      "name": "adson_7",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/adson_7.usda",
+      "mass": 0.022,
+      "position": [
+       2.76347,
+       -0.71671,
+       0.53713
+      ],
+      "orientation_wxyz": [
+       -0.989266,
+       0.010358,
+       -0.113827,
+       -0.091045
+      ]
+     },
+     {
+      "name": "adson_8",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/adson_8.usda",
+      "mass": 0.022,
+      "position": [
+       2.75961,
+       -0.69947,
+       0.5491
+      ],
+      "orientation_wxyz": [
+       -0.991576,
+       0.027599,
+       -0.110896,
+       0.060964
+      ]
+     },
+     {
+      "name": "adson_9",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/adson_9.usda",
+      "mass": 0.022,
+      "position": [
+       2.75068,
+       -0.71802,
+       0.56374
+      ],
+      "orientation_wxyz": [
+       -0.969236,
+       -0.004422,
+       -0.114192,
+       -0.217998
+      ]
+     },
+     {
+      "name": "catspaw_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/catspaw_1.usda",
+      "mass": 0.03,
+      "position": [
+       3.63916,
+       0.6882,
+       0.4732
+      ],
+      "orientation_wxyz": [
+       -0.584652,
+       1e-06,
+       0.0,
+       0.811284
+      ]
+     },
+     {
+      "name": "catspaw_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/catspaw_2.usda",
+      "mass": 0.03,
+      "position": [
+       3.62641,
+       0.75824,
+       0.48252
+      ],
+      "orientation_wxyz": [
+       0.363649,
+       0.016159,
+       0.041362,
+       0.930477
+      ]
+     },
+     {
+      "name": "catspaw_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/catspaw_3.usda",
+      "mass": 0.03,
+      "position": [
+       3.67007,
+       0.77123,
+       0.49057
+      ],
+      "orientation_wxyz": [
+       -0.457048,
+       0.041724,
+       0.015268,
+       0.888332
+      ]
+     },
+     {
+      "name": "catspaw_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/catspaw_4.usda",
+      "mass": 0.03,
+      "position": [
+       3.67026,
+       0.75975,
+       0.50666
+      ],
+      "orientation_wxyz": [
+       0.848862,
+       0.028407,
+       -0.053757,
+       0.525107
+      ]
+     },
+     {
+      "name": "catspaw_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/catspaw_5.usda",
+      "mass": 0.03,
+      "position": [
+       3.60891,
+       0.7158,
+       0.50981
+      ],
+      "orientation_wxyz": [
+       0.001457,
+       -0.030705,
+       -0.052492,
+       0.998148
+      ]
+     },
+     {
+      "name": "catspaw_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/catspaw_6.usda",
+      "mass": 0.03,
+      "position": [
+       3.61516,
+       0.75175,
+       0.53929
+      ],
+      "orientation_wxyz": [
+       -0.036445,
+       0.356034,
+       0.932806,
+       0.042237
+      ]
+     },
+     {
+      "name": "catspaw_7",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/catspaw_7.usda",
+      "mass": 0.03,
+      "position": [
+       3.65934,
+       0.70266,
+       0.52086
+      ],
+      "orientation_wxyz": [
+       0.402753,
+       0.038625,
+       -0.040313,
+       0.913604
+      ]
+     },
+     {
+      "name": "catspaw_8",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/catspaw_8.usda",
+      "mass": 0.03,
+      "position": [
+       3.65211,
+       0.73212,
+       0.53582
+      ],
+      "orientation_wxyz": [
+       -0.055037,
+       0.016077,
+       -0.053415,
+       0.996925
+      ]
+     },
+     {
+      "name": "catspaw_9",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/catspaw_9.usda",
+      "mass": 0.03,
+      "position": [
+       3.6629,
+       0.80017,
+       0.55414
+      ],
+      "orientation_wxyz": [
+       0.736591,
+       0.025844,
+       0.049432,
+       -0.674034
+      ]
+     },
+     {
+      "name": "halsey_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_1.usda",
+      "mass": 0.032,
+      "position": [
+       3.65209,
+       -0.70754,
+       1.0532
+      ],
+      "orientation_wxyz": [
+       -0.987668,
+       7e-06,
+       5.4e-05,
+       0.156563
+      ]
+     },
+     {
+      "name": "halsey_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_2.usda",
+      "mass": 0.032,
+      "position": [
+       3.63617,
+       -0.72916,
+       1.06169
+      ],
+      "orientation_wxyz": [
+       -0.999854,
+       -2.9e-05,
+       -0.000212,
+       0.017119
+      ]
+     },
+     {
+      "name": "halsey_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_3.usda",
+      "mass": 0.032,
+      "position": [
+       3.65062,
+       -0.71192,
+       1.07018
+      ],
+      "orientation_wxyz": [
+       -0.993844,
+       -2.6e-05,
+       -0.000268,
+       0.110788
+      ]
+     },
+     {
+      "name": "halsey_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_4.usda",
+      "mass": 0.032,
+      "position": [
+       3.65323,
+       -0.72225,
+       1.07866
+      ],
+      "orientation_wxyz": [
+       -0.983374,
+       -0.000165,
+       -0.000342,
+       -0.181595
+      ]
+     },
+     {
+      "name": "halsey_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_5.usda",
+      "mass": 0.032,
+      "position": [
+       3.675,
+       -0.7189,
+       1.08715
+      ],
+      "orientation_wxyz": [
+       -0.999113,
+       -0.000144,
+       -0.000307,
+       -0.042103
+      ]
+     },
+     {
+      "name": "halsey_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_6.usda",
+      "mass": 0.032,
+      "position": [
+       3.66926,
+       -0.71484,
+       1.09564
+      ],
+      "orientation_wxyz": [
+       -0.998289,
+       -0.000122,
+       -6.4e-05,
+       0.058482
+      ]
+     },
+     {
+      "name": "halsey_7",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_7.usda",
+      "mass": 0.032,
+      "position": [
+       3.64347,
+       -0.73647,
+       1.10414
+      ],
+      "orientation_wxyz": [
+       0.132953,
+       6.3e-05,
+       -0.000126,
+       0.991122
+      ]
+     },
+     {
+      "name": "halsey_8",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_8.usda",
+      "mass": 0.032,
+      "position": [
+       3.65336,
+       -0.71159,
+       1.11264
+      ],
+      "orientation_wxyz": [
+       -0.09546,
+       7.4e-05,
+       -0.000155,
+       0.995433
+      ]
+     },
+     {
+      "name": "halsey_9",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_9.usda",
+      "mass": 0.032,
+      "position": [
+       3.63354,
+       -0.70241,
+       1.12114
+      ],
+      "orientation_wxyz": [
+       -0.063963,
+       8.8e-05,
+       -0.000164,
+       0.997952
+      ]
+     },
+     {
+      "name": "halsey_10",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_10.usda",
+      "mass": 0.032,
+      "position": [
+       3.66447,
+       -0.71904,
+       1.12962
+      ],
+      "orientation_wxyz": [
+       -0.993126,
+       -0.000178,
+       -0.000203,
+       -0.117051
+      ]
+     },
+     {
+      "name": "halsey_11",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/halsey_11.usda",
+      "mass": 0.032,
+      "position": [
+       3.65409,
+       -0.71812,
+       1.13813
+      ],
+      "orientation_wxyz": [
+       -0.133952,
+       0.000203,
+       -0.000185,
+       0.990988
+      ]
+     },
+     {
+      "name": "mcdonald_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mcdonald_1.usda",
+      "mass": 0.03,
+      "position": [
+       4.53759,
+       -0.7394,
+       1.0532
+      ],
+      "orientation_wxyz": [
+       -0.098282,
+       1.2e-05,
+       1e-06,
+       0.995159
+      ]
+     },
+     {
+      "name": "mcdonald_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mcdonald_2.usda",
+      "mass": 0.03,
+      "position": [
+       4.55665,
+       -0.77495,
+       1.06069
+      ],
+      "orientation_wxyz": [
+       -0.500768,
+       0.000122,
+       4.6e-05,
+       0.865581
+      ]
+     },
+     {
+      "name": "mcdonald_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mcdonald_3.usda",
+      "mass": 0.03,
+      "position": [
+       4.5599,
+       -0.72496,
+       1.06633
+      ],
+      "orientation_wxyz": [
+       -0.891525,
+       0.056206,
+       -0.00309,
+       0.44946
+      ]
+     },
+     {
+      "name": "mcdonald_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mcdonald_4.usda",
+      "mass": 0.03,
+      "position": [
+       4.486,
+       -0.73752,
+       1.08659
+      ],
+      "orientation_wxyz": [
+       -0.069838,
+       -0.993269,
+       0.092162,
+       0.006732
+      ]
+     },
+     {
+      "name": "mcdonald_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mcdonald_5.usda",
+      "mass": 0.03,
+      "position": [
+       4.55552,
+       -0.76377,
+       1.08191
+      ],
+      "orientation_wxyz": [
+       -0.807343,
+       -0.003879,
+       -0.099884,
+       -0.581555
+      ]
+     },
+     {
+      "name": "mcdonald_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mcdonald_6.usda",
+      "mass": 0.03,
+      "position": [
+       4.55435,
+       -0.65927,
+       1.07212
+      ],
+      "orientation_wxyz": [
+       0.686743,
+       -0.007148,
+       0.078797,
+       0.722582
+      ]
+     },
+     {
+      "name": "mcdonald_7",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mcdonald_7.usda",
+      "mass": 0.03,
+      "position": [
+       4.57893,
+       -0.74192,
+       1.08534
+      ],
+      "orientation_wxyz": [
+       -0.174375,
+       0.056747,
+       0.032575,
+       0.982503
+      ]
+     },
+     {
+      "name": "mcdonald_8",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mcdonald_8.usda",
+      "mass": 0.03,
+      "position": [
+       4.55515,
+       -0.76761,
+       1.09748
+      ],
+      "orientation_wxyz": [
+       0.664644,
+       0.009462,
+       0.064744,
+       0.74429
+      ]
+     },
+     {
+      "name": "iris_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_1.usda",
+      "mass": 0.02,
+      "position": [
+       4.56048,
+       0.72218,
+       0.4732
+      ],
+      "orientation_wxyz": [
+       0.00966,
+       6.2e-05,
+       2e-06,
+       0.999953
+      ]
+     },
+     {
+      "name": "iris_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_2.usda",
+      "mass": 0.02,
+      "position": [
+       4.5474,
+       0.70112,
+       0.48068
+      ],
+      "orientation_wxyz": [
+       -0.185631,
+       4e-05,
+       0.000111,
+       0.98262
+      ]
+     },
+     {
+      "name": "iris_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_3.usda",
+      "mass": 0.02,
+      "position": [
+       4.54767,
+       0.71655,
+       0.48818
+      ],
+      "orientation_wxyz": [
+       0.967201,
+       -6.6e-05,
+       3.5e-05,
+       0.254014
+      ]
+     },
+     {
+      "name": "iris_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_4.usda",
+      "mass": 0.02,
+      "position": [
+       4.54243,
+       0.72052,
+       0.49567
+      ],
+      "orientation_wxyz": [
+       0.990617,
+       -0.000122,
+       9.9e-05,
+       -0.136665
+      ]
+     },
+     {
+      "name": "iris_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_5.usda",
+      "mass": 0.02,
+      "position": [
+       4.55458,
+       0.74148,
+       0.50315
+      ],
+      "orientation_wxyz": [
+       0.988453,
+       -0.000155,
+       0.000113,
+       -0.15153
+      ]
+     },
+     {
+      "name": "iris_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_6.usda",
+      "mass": 0.02,
+      "position": [
+       4.55068,
+       0.74441,
+       0.51064
+      ],
+      "orientation_wxyz": [
+       -0.184283,
+       5e-05,
+       3e-05,
+       0.982873
+      ]
+     },
+     {
+      "name": "iris_7",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_7.usda",
+      "mass": 0.02,
+      "position": [
+       4.54336,
+       0.73915,
+       0.51814
+      ],
+      "orientation_wxyz": [
+       -0.067605,
+       -5.3e-05,
+       4.1e-05,
+       0.997712
+      ]
+     },
+     {
+      "name": "iris_8",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_8.usda",
+      "mass": 0.02,
+      "position": [
+       4.5464,
+       0.71958,
+       0.52563
+      ],
+      "orientation_wxyz": [
+       0.984155,
+       -2.6e-05,
+       -6.9e-05,
+       -0.177312
+      ]
+     },
+     {
+      "name": "iris_9",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_9.usda",
+      "mass": 0.02,
+      "position": [
+       4.53411,
+       0.70296,
+       0.53313
+      ],
+      "orientation_wxyz": [
+       0.997954,
+       -3.5e-05,
+       -3.5e-05,
+       0.063939
+      ]
+     },
+     {
+      "name": "iris_10",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_10.usda",
+      "mass": 0.02,
+      "position": [
+       4.55228,
+       0.73193,
+       0.54062
+      ],
+      "orientation_wxyz": [
+       -0.030575,
+       6.5e-05,
+       7.2e-05,
+       0.999533
+      ]
+     },
+     {
+      "name": "iris_11",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_11.usda",
+      "mass": 0.02,
+      "position": [
+       4.55164,
+       0.71012,
+       0.54812
+      ],
+      "orientation_wxyz": [
+       -0.252882,
+       8.7e-05,
+       6.5e-05,
+       0.967497
+      ]
+     },
+     {
+      "name": "iris_12",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/iris_12.usda",
+      "mass": 0.02,
+      "position": [
+       4.55643,
+       0.74939,
+       0.55561
+      ],
+      "orientation_wxyz": [
+       0.983844,
+       -0.000123,
+       6.2e-05,
+       -0.179027
+      ]
+     },
+     {
+      "name": "gauze_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gauze_1.usda",
+      "mass": 0.008,
+      "position": [
+       4.55474,
+       -2.61682,
+       1.0607
+      ],
+      "orientation_wxyz": [
+       2.7e-05,
+       -0.997078,
+       -0.076391,
+       -4.1e-05
+      ]
+     },
+     {
+      "name": "gauze_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gauze_2.usda",
+      "mass": 0.008,
+      "position": [
+       4.55005,
+       -2.66076,
+       1.05958
+      ],
+      "orientation_wxyz": [
+       -0.740035,
+       -0.067358,
+       -0.08232,
+       0.664105
+      ]
+     },
+     {
+      "name": "gauze_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gauze_3.usda",
+      "mass": 0.008,
+      "position": [
+       4.55667,
+       -2.67564,
+       1.06386
+      ],
+      "orientation_wxyz": [
+       -0.993327,
+       -0.105766,
+       -0.011587,
+       -0.04451
+      ]
+     },
+     {
+      "name": "gauze_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gauze_4.usda",
+      "mass": 0.008,
+      "position": [
+       4.54904,
+       -2.60096,
+       1.0607
+      ],
+      "orientation_wxyz": [
+       0.687965,
+       -8.8e-05,
+       0.000151,
+       0.725744
+      ]
+     },
+     {
+      "name": "gauze_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gauze_5.usda",
+      "mass": 0.008,
+      "position": [
+       4.54775,
+       -2.61785,
+       1.07417
+      ],
+      "orientation_wxyz": [
+       -0.712622,
+       0.073523,
+       0.075546,
+       0.693582
+      ]
+     },
+     {
+      "name": "gauze_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gauze_6.usda",
+      "mass": 0.008,
+      "position": [
+       4.54933,
+       -2.67444,
+       1.07738
+      ],
+      "orientation_wxyz": [
+       -0.978585,
+       -0.159234,
+       0.016681,
+       -0.129373
+      ]
+     },
+     {
+      "name": "stevens_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/stevens_1.usda",
+      "mass": 0.025,
+      "position": [
+       4.55423,
+       -1.21122,
+       0.4732
+      ],
+      "orientation_wxyz": [
+       0.993424,
+       3e-06,
+       -2e-05,
+       0.114492
+      ]
+     },
+     {
+      "name": "stevens_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/stevens_2.usda",
+      "mass": 0.025,
+      "position": [
+       4.53176,
+       -1.24657,
+       0.48071
+      ],
+      "orientation_wxyz": [
+       0.056766,
+       0.000139,
+       4.8e-05,
+       0.998388
+      ]
+     },
+     {
+      "name": "stevens_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/stevens_3.usda",
+      "mass": 0.025,
+      "position": [
+       4.54525,
+       -1.22862,
+       0.4882
+      ],
+      "orientation_wxyz": [
+       0.987443,
+       -6.6e-05,
+       0.000101,
+       -0.157979
+      ]
+     },
+     {
+      "name": "stevens_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/stevens_4.usda",
+      "mass": 0.025,
+      "position": [
+       4.5309,
+       -1.24993,
+       0.49571
+      ],
+      "orientation_wxyz": [
+       -0.040312,
+       0.00017,
+       1.6e-05,
+       0.999187
+      ]
+     },
+     {
+      "name": "stevens_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/stevens_5.usda",
+      "mass": 0.025,
+      "position": [
+       4.53781,
+       -1.21415,
+       0.50321
+      ],
+      "orientation_wxyz": [
+       0.99874,
+       -1.8e-05,
+       0.000169,
+       0.050179
+      ]
+     },
+     {
+      "name": "stevens_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/stevens_6.usda",
+      "mass": 0.025,
+      "position": [
+       4.55096,
+       -1.21697,
+       0.5107
+      ],
+      "orientation_wxyz": [
+       0.976338,
+       6e-06,
+       0.00025,
+       0.216249
+      ]
+     },
+     {
+      "name": "stevens_7",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/stevens_7.usda",
+      "mass": 0.025,
+      "position": [
+       4.54943,
+       -1.20397,
+       0.5182
+      ],
+      "orientation_wxyz": [
+       -0.182242,
+       0.000245,
+       2e-06,
+       0.983254
+      ]
+     },
+     {
+      "name": "mosquito_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_1.usda",
+      "mass": 0.028,
+      "position": [
+       3.64218,
+       -1.24105,
+       1.0532
+      ],
+      "orientation_wxyz": [
+       0.084136,
+       5.4e-05,
+       -3e-06,
+       0.996454
+      ]
+     },
+     {
+      "name": "mosquito_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_2.usda",
+      "mass": 0.028,
+      "position": [
+       3.65298,
+       -1.24889,
+       1.06169
+      ],
+      "orientation_wxyz": [
+       0.073345,
+       -0.00011,
+       3.9e-05,
+       0.997307
+      ]
+     },
+     {
+      "name": "mosquito_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_3.usda",
+      "mass": 0.028,
+      "position": [
+       3.66891,
+       -1.23788,
+       1.07019
+      ],
+      "orientation_wxyz": [
+       -0.062087,
+       -5.4e-05,
+       5.9e-05,
+       0.998071
+      ]
+     },
+     {
+      "name": "mosquito_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_4.usda",
+      "mass": 0.028,
+      "position": [
+       3.61671,
+       -1.21879,
+       1.07014
+      ],
+      "orientation_wxyz": [
+       -0.000374,
+       -0.278878,
+       0.001297,
+       0.960326
+      ]
+     },
+     {
+      "name": "mosquito_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_5.usda",
+      "mass": 0.028,
+      "position": [
+       3.66247,
+       -1.22731,
+       1.08633
+      ],
+      "orientation_wxyz": [
+       0.987515,
+       -0.013777,
+       0.116189,
+       -0.105477
+      ]
+     },
+     {
+      "name": "mosquito_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_6.usda",
+      "mass": 0.028,
+      "position": [
+       3.66245,
+       -1.23681,
+       1.09509
+      ],
+      "orientation_wxyz": [
+       0.984666,
+       -0.016611,
+       0.115791,
+       -0.129418
+      ]
+     },
+     {
+      "name": "mosquito_7",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_7.usda",
+      "mass": 0.028,
+      "position": [
+       3.66466,
+       -1.24548,
+       1.10332
+      ],
+      "orientation_wxyz": [
+       -0.113728,
+       0.11634,
+       -0.012031,
+       0.986603
+      ]
+     },
+     {
+      "name": "mosquito_8",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_8.usda",
+      "mass": 0.028,
+      "position": [
+       3.65554,
+       -1.24476,
+       1.11423
+      ],
+      "orientation_wxyz": [
+       0.976829,
+       -0.022414,
+       0.114634,
+       -0.179337
+      ]
+     },
+     {
+      "name": "mosquito_9",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_9.usda",
+      "mass": 0.028,
+      "position": [
+       3.64962,
+       -1.22851,
+       1.12433
+      ],
+      "orientation_wxyz": [
+       -0.109668,
+       0.116222,
+       -0.011531,
+       0.987083
+      ]
+     },
+     {
+      "name": "mosquito_10",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_10.usda",
+      "mass": 0.028,
+      "position": [
+       3.63439,
+       -1.22439,
+       1.13668
+      ],
+      "orientation_wxyz": [
+       0.039123,
+       0.116707,
+       0.005923,
+       0.992378
+      ]
+     },
+     {
+      "name": "mosquito_11",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_11.usda",
+      "mass": 0.028,
+      "position": [
+       3.65617,
+       -1.24577,
+       1.14028
+      ],
+      "orientation_wxyz": [
+       0.157382,
+       0.115202,
+       0.019817,
+       0.980595
+      ]
+     },
+     {
+      "name": "mosquito_12",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/mosquito_12.usda",
+      "mass": 0.028,
+      "position": [
+       3.65635,
+       -1.2483,
+       1.14898
+      ],
+      "orientation_wxyz": [
+       0.992742,
+       0.002014,
+       0.116887,
+       0.02824
+      ]
+     },
+     {
+      "name": "gillies_1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_1.usda",
+      "mass": 0.018,
+      "position": [
+       2.74069,
+       -2.72538,
+       0.4732
+      ],
+      "orientation_wxyz": [
+       -0.714666,
+       -1.3e-05,
+       1.3e-05,
+       -0.699466
+      ]
+     },
+     {
+      "name": "gillies_2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_2.usda",
+      "mass": 0.018,
+      "position": [
+       2.74894,
+       -2.62616,
+       0.4732
+      ],
+      "orientation_wxyz": [
+       0.604994,
+       8e-06,
+       -6e-06,
+       0.79623
+      ]
+     },
+     {
+      "name": "gillies_3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_3.usda",
+      "mass": 0.018,
+      "position": [
+       2.76156,
+       -2.66605,
+       0.48069
+      ],
+      "orientation_wxyz": [
+       -0.899567,
+       -0.000156,
+       0.000218,
+       -0.436783
+      ]
+     },
+     {
+      "name": "gillies_4",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_4.usda",
+      "mass": 0.018,
+      "position": [
+       2.75477,
+       -2.679,
+       0.49682
+      ],
+      "orientation_wxyz": [
+       0.037207,
+       -0.944343,
+       0.326601,
+       -0.012818
+      ]
+     },
+     {
+      "name": "gillies_5",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_5.usda",
+      "mass": 0.018,
+      "position": [
+       2.73943,
+       -2.70179,
+       0.49464
+      ],
+      "orientation_wxyz": [
+       -0.960161,
+       -0.036586,
+       0.014531,
+       0.276662
+      ]
+     },
+     {
+      "name": "gillies_6",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_6.usda",
+      "mass": 0.018,
+      "position": [
+       2.73773,
+       -2.66822,
+       0.50418
+      ],
+      "orientation_wxyz": [
+       -0.461606,
+       -0.03574,
+       -0.016498,
+       0.886211
+      ]
+     },
+     {
+      "name": "gillies_7",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_7.usda",
+      "mass": 0.018,
+      "position": [
+       2.74815,
+       -2.68897,
+       0.5109
+      ],
+      "orientation_wxyz": [
+       0.312772,
+       -0.013043,
+       -0.037407,
+       0.949002
+      ]
+     },
+     {
+      "name": "gillies_8",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_8.usda",
+      "mass": 0.018,
+      "position": [
+       2.74647,
+       -2.72952,
+       0.51579
+      ],
+      "orientation_wxyz": [
+       -0.646949,
+       -0.038702,
+       -0.008363,
+       0.761505
+      ]
+     },
+     {
+      "name": "gillies_9",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_9.usda",
+      "mass": 0.018,
+      "position": [
+       2.74085,
+       -2.68421,
+       0.52587
+      ],
+      "orientation_wxyz": [
+       -0.797302,
+       -0.039486,
+       0.00023,
+       0.602288
+      ]
+     },
+     {
+      "name": "gillies_10",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_10.usda",
+      "mass": 0.018,
+      "position": [
+       2.73165,
+       -2.73375,
+       0.52837
+      ],
+      "orientation_wxyz": [
+       -0.88181,
+       -0.05983,
+       0.044893,
+       -0.465634
+      ]
+     },
+     {
+      "name": "gillies_11",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_11.usda",
+      "mass": 0.018,
+      "position": [
+       2.74649,
+       -2.6708,
+       0.54224
+      ],
+      "orientation_wxyz": [
+       -0.893505,
+       -0.020699,
+       -0.029487,
+       0.447606
+      ]
+     },
+     {
+      "name": "gillies_12",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_12.usda",
+      "mass": 0.018,
+      "position": [
+       2.75368,
+       -2.70107,
+       0.54764
+      ],
+      "orientation_wxyz": [
+       -0.032404,
+       0.051534,
+       -0.082988,
+       0.99469
+      ]
+     },
+     {
+      "name": "gillies_13",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_13.usda",
+      "mass": 0.018,
+      "position": [
+       2.75855,
+       -2.71721,
+       0.55209
+      ],
+      "orientation_wxyz": [
+       -0.659053,
+       -0.013207,
+       -0.096795,
+       0.745725
+      ]
+     },
+     {
+      "name": "gillies_14",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/gillies_14.usda",
+      "mass": 0.018,
+      "position": [
+       2.76116,
+       -2.71681,
+       0.55951
+      ],
+      "orientation_wxyz": [
+       -0.931156,
+       -0.056913,
+       -0.079402,
+       0.351291
+      ]
+     },
+     {
+      "name": "cart",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/cart.usda",
+      "mass": 25.0,
+      "position": [
+       1.3,
+       0.0,
+       0.0004
+      ],
+      "orientation_wxyz": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "name": "tray1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/tray_CTR-07_1.usda",
+      "mass": 0.11,
+      "position": [
+       1.892,
+       0.137,
+       0.8008
+      ],
+      "orientation_wxyz": [
+       0.70711,
+       0.0,
+       0.0,
+       -0.70711
+      ]
+     },
+     {
+      "name": "label1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/label_CTR-07_0.usda",
+      "mass": 0.002,
+      "position": [
+       -1.5,
+       0.57,
+       0.0006
+      ],
+      "orientation_wxyz": [
+       0.70711,
+       0.0,
+       0.0,
+       0.70711
+      ]
+     },
+     {
+      "name": "tray2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/tray_MIN-08_2.usda",
+      "mass": 0.11,
+      "position": [
+       1.892,
+       -0.137,
+       0.8008
+      ],
+      "orientation_wxyz": [
+       0.70711,
+       0.0,
+       0.0,
+       -0.70711
+      ]
+     },
+     {
+      "name": "label2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/label_MIN-08_1.usda",
+      "mass": 0.002,
+      "position": [
+       -1.5,
+       0.68,
+       0.0006
+      ],
+      "orientation_wxyz": [
+       0.70711,
+       0.0,
+       0.0,
+       0.70711
+      ]
+     },
+     {
+      "name": "insert1",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/insert.usda",
+      "mass": 0.09,
+      "position": [
+       -0.42,
+       0.04,
+       0.7487
+      ],
+      "orientation_wxyz": [
+       0.70711,
+       0.0,
+       0.0,
+       0.70711
+      ]
+     },
+     {
+      "name": "insert2",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/insert.usda",
+      "mass": 0.09,
+      "position": [
+       -0.42,
+       0.04,
+       0.7887
+      ],
+      "orientation_wxyz": [
+       0.70711,
+       0.0,
+       0.0,
+       0.70711
+      ]
+     },
+     {
+      "name": "insert3",
+      "type": "usd",
+      "usd_path": "${packages.archive.surgical-kitting-assets}/scene/insert.usda",
+      "mass": 0.09,
+      "position": [
+       -0.42,
+       0.04,
+       0.8287
+      ],
+      "orientation_wxyz": [
+       0.70711,
+       0.0,
+       0.0,
+       0.70711
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "scan-camera",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "attributes": {
+    "world": "sim-world",
+    "parent_prim": "/World/cart",
+    "local_position": [
+     0.833,
+     0.0,
+     1.402
+    ],
+    "local_orientation_wxyz": [
+     0.19094,
+     -0.68084,
+     -0.68084,
+     0.19094
+    ],
+    "local_camera_axes": "ros",
+    "width": 2592,
+    "height": 1944,
+    "fov_deg": 40
+   }
+  },
+  {
+   "name": "carton-1-lid",
+   "api": "rdk:component:arm",
+   "model": "viam-labs:isaac-sim:arm",
+   "attributes": {
+    "world": "sim-world",
+    "usd_path": "${packages.archive.surgical-kitting-assets}/scene/carton0.usda",
+    "prim_path": "/World/carton1",
+    "fixed_base_link": "rail",
+    "joint_names": [
+     "lid_joint",
+     "tuck_joint"
+    ],
+    "end_effector_prim": "/World/carton1/lid",
+    "initial_joint_positions_deg": [
+     104.0,
+     98.0
+    ],
+    "drive_stiffness": [
+     1.0,
+     0.3
+    ],
+    "drive_damping": [
+     0.05,
+     0.01
+    ]
+   }
+  },
+  {
+   "name": "carton-1-slide",
+   "api": "rdk:component:arm",
+   "model": "viam-labs:isaac-sim:arm",
+   "attributes": {
+    "world": "sim-world",
+    "prim_path": "/World/carton1",
+    "joint_names": [
+     "box_slide"
+    ],
+    "end_effector_prim": "/World/carton1/carton"
+   },
+   "depends_on": [
+    "carton-1-lid"
+   ]
+  },
+  {
+   "name": "carton-1-glue",
+   "api": "rdk:component:gripper",
+   "model": "viam-labs:isaac-sim:gripper",
+   "attributes": {
+    "world": "sim-world",
+    "arm": "carton-1-lid",
+    "asset": "suction",
+    "suction_backend": "weld",
+    "parent_prim": "/World/carton1/lid",
+    "local_position": [
+     0,
+     -0.1735,
+     0.0005
+    ],
+    "cup_radius_m": 0.01,
+    "cup_height_m": 0.001,
+    "reach_m": 0.003
+   },
+   "depends_on": [
+    "carton-1-lid"
+   ]
+  },
+  {
+   "name": "carton-2-lid",
+   "api": "rdk:component:arm",
+   "model": "viam-labs:isaac-sim:arm",
+   "attributes": {
+    "world": "sim-world",
+    "usd_path": "${packages.archive.surgical-kitting-assets}/scene/carton1.usda",
+    "prim_path": "/World/carton2",
+    "fixed_base_link": "rail",
+    "joint_names": [
+     "lid_joint",
+     "tuck_joint"
+    ],
+    "end_effector_prim": "/World/carton2/lid",
+    "initial_joint_positions_deg": [
+     104.0,
+     98.0
+    ],
+    "drive_stiffness": [
+     1.0,
+     0.3
+    ],
+    "drive_damping": [
+     0.05,
+     0.01
+    ]
+   }
+  },
+  {
+   "name": "carton-2-slide",
+   "api": "rdk:component:arm",
+   "model": "viam-labs:isaac-sim:arm",
+   "attributes": {
+    "world": "sim-world",
+    "prim_path": "/World/carton2",
+    "joint_names": [
+     "box_slide"
+    ],
+    "end_effector_prim": "/World/carton2/carton"
+   },
+   "depends_on": [
+    "carton-2-lid"
+   ]
+  },
+  {
+   "name": "carton-2-glue",
+   "api": "rdk:component:gripper",
+   "model": "viam-labs:isaac-sim:gripper",
+   "attributes": {
+    "world": "sim-world",
+    "arm": "carton-2-lid",
+    "asset": "suction",
+    "suction_backend": "weld",
+    "parent_prim": "/World/carton2/lid",
+    "local_position": [
+     0,
+     -0.1735,
+     0.0005
+    ],
+    "cup_radius_m": 0.01,
+    "cup_height_m": 0.001,
+    "reach_m": 0.003
+   },
+   "depends_on": [
+    "carton-2-lid"
+   ]
+  },
+  {
+   "name": "label-press",
+   "api": "rdk:component:arm",
+   "model": "viam-labs:isaac-sim:arm",
+   "attributes": {
+    "world": "sim-world",
+    "usd_path": "${packages.archive.surgical-kitting-assets}/scene/labeller.urdf",
+    "prim_path": "/World/labeller",
+    "urdf_fix_base": true,
+    "joint_names": [
+     "tamp_joint"
+    ],
+    "end_effector_prim": "/World/labeller/tamp"
+   }
+  },
+  {
+   "name": "label-press-vacuum",
+   "api": "rdk:component:gripper",
+   "model": "viam-labs:isaac-sim:gripper",
+   "attributes": {
+    "world": "sim-world",
+    "arm": "label-press",
+    "asset": "suction",
+    "suction_backend": "weld",
+    "parent_prim": "/World/labeller/tamp",
+    "local_position": [
+     0,
+     0,
+     0.022
+    ],
+    "local_orientation_rpy_deg": [
+     180,
+     0,
+     0
+    ],
+    "cup_radius_m": 0.01,
+    "cup_height_m": 0.02,
+    "reach_m": 0.004
+   },
+   "depends_on": [
+    "label-press"
+   ]
+  },
+  {
+   "name": "label-check-camera",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     -1.35,
+     0.34,
+     0.873
+    ],
+    "width": 1600,
+    "height": 1200,
+    "fov_deg": 13
+   },
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -1350.0,
+     "y": 940.0,
+     "z": 1723.0
+    }
+   }
+  },
+  {
+   "name": "label-check-camera-2",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     -1.35,
+     0.34,
+     0.873
+    ],
+    "width": 1600,
+    "height": 1200,
+    "fov_deg": 9
+   },
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -1350.0,
+     "y": 1210.0,
+     "z": 2103.0
+    }
+   }
+  },
+  {
+   "name": "shelves-camera",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     3.6,
+     -0.1,
+     0.8
+    ],
+    "width": 1920,
+    "height": 1080,
+    "fov_deg": 80
+   },
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 950.0,
+     "y": -1050.0,
+     "z": 2050.0
+    }
+   }
+  },
+  {
+   "name": "aisle-1-camera",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     3.2,
+     0.0,
+     0.75
+    ],
+    "width": 1920,
+    "height": 1080,
+    "fov_deg": 60
+   },
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 6750.0,
+     "y": 100.0,
+     "z": 2100.0
+    }
+   }
+  },
+  {
+   "name": "aisle-2-camera",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     4.0,
+     -1.98,
+     0.7
+    ],
+    "width": 1920,
+    "height": 1080,
+    "fov_deg": 60
+   },
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": 950.0,
+     "y": -1550.0,
+     "z": 2050.0
+    }
+   }
+  },
+  {
+   "name": "bench-camera",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     -1.02,
+     0.32,
+     0.92
+    ],
+    "width": 1920,
+    "height": 1080,
+    "fov_deg": 60
+   },
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -250.0,
+     "y": 1350.0,
+     "z": 1720.0
+    }
+   }
+  },
+  {
+   "name": "label-camera",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     -1.46,
+     0.36,
+     0.93
+    ],
+    "width": 1920,
+    "height": 1080,
+    "fov_deg": 70
+   },
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -1020.0,
+     "y": 920.0,
+     "z": 1320.0
+    }
+   }
+  },
+  {
+   "name": "lane-camera",
+   "api": "rdk:component:camera",
+   "model": "viam-labs:isaac-sim:camera",
+   "attributes": {
+    "world": "sim-world",
+    "target": [
+     -0.9,
+     0.1,
+     0.85
+    ],
+    "width": 1920,
+    "height": 1080,
+    "fov_deg": 70
+   },
+   "frame": {
+    "parent": "world",
+    "translation": {
+     "x": -3550.0,
+     "y": -1350.0,
+     "z": 1950.0
+    }
+   }
+  }
+ ]
+}

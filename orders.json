@@ -1,0 +1,546 @@
+{
+ "orders": [
+  {
+   "id": "KIT-CTR-07-000142",
+   "kit": "CTR-07",
+   "tray": "tray1",
+   "label": "label1"
+  },
+  {
+   "id": "KIT-MIN-08-000143",
+   "kit": "MIN-08",
+   "tray": "tray2",
+   "label": "label2"
+  }
+ ],
+ "seed": 1,
+ "faults": [],
+ "today": "2026-12-23",
+ "stock": {
+  "1L1H2": [
+   {
+    "prop": "scalpel_1",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S101"
+   },
+   {
+    "prop": "scalpel_2",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S102"
+   },
+   {
+    "prop": "scalpel_3",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S103"
+   },
+   {
+    "prop": "scalpel_4",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S104"
+   },
+   {
+    "prop": "scalpel_5",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S105"
+   },
+   {
+    "prop": "scalpel_6",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S106"
+   },
+   {
+    "prop": "scalpel_7",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S107"
+   },
+   {
+    "prop": "scalpel_8",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S108"
+   },
+   {
+    "prop": "scalpel_9",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S109"
+   },
+   {
+    "prop": "scalpel_10",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S110"
+   },
+   {
+    "prop": "scalpel_11",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S111"
+   },
+   {
+    "prop": "scalpel_12",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S112"
+   },
+   {
+    "prop": "scalpel_13",
+    "item": "scalpel",
+    "code": "CTP-3015/26K0917/X290610/S113"
+   }
+  ],
+  "1R1L2": [
+   {
+    "prop": "adson_1",
+    "item": "adson",
+    "code": "CTP-6120/26K0917/X290610/S115"
+   },
+   {
+    "prop": "adson_2",
+    "item": "adson",
+    "code": "CTP-6120/26K0917/X290610/S116"
+   },
+   {
+    "prop": "adson_3",
+    "item": "adson",
+    "code": "CTP-6120/26K0917/X290610/S117"
+   },
+   {
+    "prop": "adson_4",
+    "item": "adson",
+    "code": "CTP-6120/26K0917/X290610/S118"
+   },
+   {
+    "prop": "adson_5",
+    "item": "adson",
+    "code": "CTP-6120/26K0917/X290610/S119"
+   },
+   {
+    "prop": "adson_6",
+    "item": "adson",
+    "code": "CTP-6120/26K0917/X290610/S120"
+   },
+   {
+    "prop": "adson_7",
+    "item": "adson",
+    "code": "CTP-6120/26K0917/X290610/S121"
+   },
+   {
+    "prop": "adson_8",
+    "item": "adson",
+    "code": "CTP-6120/26K0917/X290610/S122"
+   },
+   {
+    "prop": "adson_9",
+    "item": "adson",
+    "code": "CTP-6120/26K0917/X290610/S123"
+   }
+  ],
+  "1L2L2": [
+   {
+    "prop": "catspaw_1",
+    "item": "catspaw",
+    "code": "CTP-2150/26K0917/X290610/S129"
+   },
+   {
+    "prop": "catspaw_2",
+    "item": "catspaw",
+    "code": "CTP-2150/26K0917/X290610/S130"
+   },
+   {
+    "prop": "catspaw_3",
+    "item": "catspaw",
+    "code": "CTP-2150/26K0917/X290610/S131"
+   },
+   {
+    "prop": "catspaw_4",
+    "item": "catspaw",
+    "code": "CTP-2150/26K0917/X290610/S132"
+   },
+   {
+    "prop": "catspaw_5",
+    "item": "catspaw",
+    "code": "CTP-2150/26K0917/X290610/S133"
+   },
+   {
+    "prop": "catspaw_6",
+    "item": "catspaw",
+    "code": "CTP-2150/26K0917/X290610/S134"
+   },
+   {
+    "prop": "catspaw_7",
+    "item": "catspaw",
+    "code": "CTP-2150/26K0917/X290610/S135"
+   },
+   {
+    "prop": "catspaw_8",
+    "item": "catspaw",
+    "code": "CTP-2150/26K0917/X290610/S136"
+   },
+   {
+    "prop": "catspaw_9",
+    "item": "catspaw",
+    "code": "CTP-2150/26K0917/X290610/S137"
+   }
+  ],
+  "1R2H2": [
+   {
+    "prop": "halsey_1",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S143"
+   },
+   {
+    "prop": "halsey_2",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S144"
+   },
+   {
+    "prop": "halsey_3",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S145"
+   },
+   {
+    "prop": "halsey_4",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S146"
+   },
+   {
+    "prop": "halsey_5",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S147"
+   },
+   {
+    "prop": "halsey_6",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S148"
+   },
+   {
+    "prop": "halsey_7",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S149"
+   },
+   {
+    "prop": "halsey_8",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S150"
+   },
+   {
+    "prop": "halsey_9",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S151"
+   },
+   {
+    "prop": "halsey_10",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S152"
+   },
+   {
+    "prop": "halsey_11",
+    "item": "halsey",
+    "code": "CTP-7130/26K0917/X290610/S153"
+   }
+  ],
+  "1R3H2": [
+   {
+    "prop": "mcdonald_1",
+    "item": "mcdonald",
+    "code": "CTP-1190/26K0917/X290610/S157"
+   },
+   {
+    "prop": "mcdonald_2",
+    "item": "mcdonald",
+    "code": "CTP-1190/26K0917/X290610/S158"
+   },
+   {
+    "prop": "mcdonald_3",
+    "item": "mcdonald",
+    "code": "CTP-1190/26K0917/X290610/S159"
+   },
+   {
+    "prop": "mcdonald_4",
+    "item": "mcdonald",
+    "code": "CTP-1190/26K0917/X290610/S160"
+   },
+   {
+    "prop": "mcdonald_5",
+    "item": "mcdonald",
+    "code": "CTP-1190/26K0917/X290610/S161"
+   },
+   {
+    "prop": "mcdonald_6",
+    "item": "mcdonald",
+    "code": "CTP-1190/26K0917/X290610/S162"
+   },
+   {
+    "prop": "mcdonald_7",
+    "item": "mcdonald",
+    "code": "CTP-1190/26K0917/X290610/S163"
+   },
+   {
+    "prop": "mcdonald_8",
+    "item": "mcdonald",
+    "code": "CTP-1190/26K0917/X290610/S164"
+   }
+  ],
+  "1L3L2": [
+   {
+    "prop": "iris_1",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S171"
+   },
+   {
+    "prop": "iris_2",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S172"
+   },
+   {
+    "prop": "iris_3",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S173"
+   },
+   {
+    "prop": "iris_4",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S174"
+   },
+   {
+    "prop": "iris_5",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S175"
+   },
+   {
+    "prop": "iris_6",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S176"
+   },
+   {
+    "prop": "iris_7",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S177"
+   },
+   {
+    "prop": "iris_8",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S178"
+   },
+   {
+    "prop": "iris_9",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S179"
+   },
+   {
+    "prop": "iris_10",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S180"
+   },
+   {
+    "prop": "iris_11",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S181"
+   },
+   {
+    "prop": "iris_12",
+    "item": "iris",
+    "code": "CTP-5140/26K0917/X290610/S182"
+   }
+  ],
+  "2L1H2": [
+   {
+    "prop": "gauze_1",
+    "item": "gauze",
+    "code": "CTP-4050/26K0917/X290610/S185"
+   },
+   {
+    "prop": "gauze_2",
+    "item": "gauze",
+    "code": "CTP-4050/26K0917/X290610/S186"
+   },
+   {
+    "prop": "gauze_3",
+    "item": "gauze",
+    "code": "CTP-4050/26K0917/X290610/S187"
+   },
+   {
+    "prop": "gauze_4",
+    "item": "gauze",
+    "code": "CTP-4050/26K0917/X290610/S188"
+   },
+   {
+    "prop": "gauze_5",
+    "item": "gauze",
+    "code": "CTP-4050/26K0917/X290610/S189"
+   },
+   {
+    "prop": "gauze_6",
+    "item": "gauze",
+    "code": "CTP-4050/26K0917/X290610/S190"
+   }
+  ],
+  "2R1L2": [
+   {
+    "prop": "stevens_1",
+    "item": "stevens",
+    "code": "CTP-5110/26K0917/X290610/S199"
+   },
+   {
+    "prop": "stevens_2",
+    "item": "stevens",
+    "code": "CTP-5110/26K0917/X290610/S200"
+   },
+   {
+    "prop": "stevens_3",
+    "item": "stevens",
+    "code": "CTP-5110/26K0917/X290610/S201"
+   },
+   {
+    "prop": "stevens_4",
+    "item": "stevens",
+    "code": "CTP-5110/26K0917/X290610/S202"
+   },
+   {
+    "prop": "stevens_5",
+    "item": "stevens",
+    "code": "CTP-5110/26K0917/X290610/S203"
+   },
+   {
+    "prop": "stevens_6",
+    "item": "stevens",
+    "code": "CTP-5110/26K0917/X290610/S204"
+   },
+   {
+    "prop": "stevens_7",
+    "item": "stevens",
+    "code": "CTP-5110/26K0917/X290610/S205"
+   }
+  ],
+  "2R2H2": [
+   {
+    "prop": "mosquito_1",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S213"
+   },
+   {
+    "prop": "mosquito_2",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S214"
+   },
+   {
+    "prop": "mosquito_3",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S215"
+   },
+   {
+    "prop": "mosquito_4",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S216"
+   },
+   {
+    "prop": "mosquito_5",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S217"
+   },
+   {
+    "prop": "mosquito_6",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S218"
+   },
+   {
+    "prop": "mosquito_7",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S219"
+   },
+   {
+    "prop": "mosquito_8",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S220"
+   },
+   {
+    "prop": "mosquito_9",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S221"
+   },
+   {
+    "prop": "mosquito_10",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S222"
+   },
+   {
+    "prop": "mosquito_11",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S223"
+   },
+   {
+    "prop": "mosquito_12",
+    "item": "mosquito",
+    "code": "CTP-7210/26K0917/X290610/S224"
+   }
+  ],
+  "2L3L2": [
+   {
+    "prop": "gillies_1",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S227"
+   },
+   {
+    "prop": "gillies_2",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S228"
+   },
+   {
+    "prop": "gillies_3",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S229"
+   },
+   {
+    "prop": "gillies_4",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S230"
+   },
+   {
+    "prop": "gillies_5",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S231"
+   },
+   {
+    "prop": "gillies_6",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S232"
+   },
+   {
+    "prop": "gillies_7",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S233"
+   },
+   {
+    "prop": "gillies_8",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S234"
+   },
+   {
+    "prop": "gillies_9",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S235"
+   },
+   {
+    "prop": "gillies_10",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S236"
+   },
+   {
+    "prop": "gillies_11",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S237"
+   },
+   {
+    "prop": "gillies_12",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S238"
+   },
+   {
+    "prop": "gillies_13",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S239"
+   },
+   {
+    "prop": "gillies_14",
+    "item": "gillies",
+    "code": "CTP-2310/26K0917/X290610/S240"
+   }
+  ]
+ }
+}

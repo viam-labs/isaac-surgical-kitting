@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+out/
+machine.mine.json
+.pytest_cache/

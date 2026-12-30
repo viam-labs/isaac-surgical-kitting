@@ -1,0 +1,22 @@
+#usda 1.0
+(
+    defaultPrim = "Part"
+    metersPerUnit = 1
+    kilogramsPerUnit = 1
+    upAxis = "Z"
+)
+def "Part" (
+    prepend references = @./tray_MIN-08.usda@
+)
+{
+    over "looks"
+    {
+        over "tag_1"
+        {
+            over "diffuseColor"
+            {
+                asset inputs:file = @../tex/tag_2.png@
+            }
+        }
+    }
+}

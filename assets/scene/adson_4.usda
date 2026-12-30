@@ -1,0 +1,22 @@
+#usda 1.0
+(
+    defaultPrim = "Part"
+    metersPerUnit = 1
+    kilogramsPerUnit = 1
+    upAxis = "Z"
+)
+def "Part" (
+    prepend references = @./adson.usda@
+)
+{
+    over "looks"
+    {
+        over "sticker_adson"
+        {
+            over "diffuseColor"
+            {
+                asset inputs:file = @../tex/u_adson_4.png@
+            }
+        }
+    }
+}

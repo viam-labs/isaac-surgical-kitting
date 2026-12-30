@@ -1,0 +1,22 @@
+#usda 1.0
+(
+    defaultPrim = "Part"
+    metersPerUnit = 1
+    kilogramsPerUnit = 1
+    upAxis = "Z"
+)
+def "Part" (
+    prepend references = @./mosquito.usda@
+)
+{
+    over "looks"
+    {
+        over "sticker_mosquito"
+        {
+            over "diffuseColor"
+            {
+                asset inputs:file = @../tex/u_mosquito_4.png@
+            }
+        }
+    }
+}

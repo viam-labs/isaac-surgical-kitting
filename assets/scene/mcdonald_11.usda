@@ -1,0 +1,22 @@
+#usda 1.0
+(
+    defaultPrim = "Part"
+    metersPerUnit = 1
+    kilogramsPerUnit = 1
+    upAxis = "Z"
+)
+def "Part" (
+    prepend references = @./mcdonald.usda@
+)
+{
+    over "looks"
+    {
+        over "sticker_mcdonald"
+        {
+            over "diffuseColor"
+            {
+                asset inputs:file = @../tex/u_mcdonald_11.png@
+            }
+        }
+    }
+}
