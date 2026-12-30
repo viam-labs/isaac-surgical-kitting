@@ -150,7 +150,7 @@ Expiry dates are judged as of 2026-12-23.
 
 | Check | Result |
 |---|---|
-| Starts | 2 of 2, all components ready: one with this stock, one with planted faults |
+| Starts | 3 of 3, all components ready: two with this stock, one with planted faults |
 | Piles | every pouch within 0.9 mm of its stored place; none moved while the label press worked |
 | `scan-camera` | read 10 of 10 pouches set down in front of it, one of each item |
 | Lid shut over a full kit | 5 of 5, insert still seated |

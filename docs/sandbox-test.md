@@ -25,7 +25,11 @@
 | Start | `scripts/check_ready.py` | 18 of 18 components, 109 of 109 props |
 | The score takes a good kit and refuses a wrong one | `bad_kits.py` | good kit taken; 7 of 7 wrong ones refused, each for its own reason: one missing, one too many, wrong item, expired, serial number used twice, tilted pouch, no insert |
 
-The machine logs of both starts hold no out-of-memory message.
+## The public scene package, a third start
+
+A machine in another organization, with `machine.json` as committed, downloaded `surgical-kitting-assets` 1.0.0. 18 of 18 components answered, 109 of 109 props were in place, and the commands of the README, step 4, ended with the order judged ready to ship.
+
+The machine logs of the three starts hold no out-of-memory message.
 
 ## What earlier trials changed
 
